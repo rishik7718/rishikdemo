@@ -1,4 +1,5 @@
 # rishikdemo
 this is my first git repo
 <br>
-author - Rishik
+author - Rishik kumar .
+
